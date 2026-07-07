@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockAlerter — 주가·추세선 알림 앱 | 국내·미국 전 종목</title>
+<meta name="description" content="차트에 추세선을 긋고 이탈하면 바로 알림. 코스피·코스닥·나스닥·NYSE 16,000+ 전 종목 실시간 시세, 52주 신고가 프리셋 알림, 종목 토론방. 알림 3개까지 무료.">
+<meta property="og:title" content="StockAlerter — 주가·추세선 알림">
+<meta property="og:description" content="차트에 선을 긋고, 이탈하면 알림 받으세요. 국장+미장 전 종목.">
+<meta property="og:type" content="website">
+<style>
+  :root { --bg:#0B1220; --bg2:#101B33; --surface:rgba(255,255,255,.05); --border:rgba(255,255,255,.12);
+    --ink:#F1F5FB; --body:#AAB6CC; --mint:#2DD4BF; --blue:#2563EB; --blue-soft:#7EA6F4; --amber:#FBBF24; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;
+    background:linear-gradient(170deg,var(--bg) 0%,var(--bg2) 70%,#0E2238 100%); color:var(--ink);
+    line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:28px 0; display:flex; align-items:center; gap:14px; }
+  .mark { width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg,var(--blue),var(--mint));
+    display:flex; align-items:center; justify-content:center; font-weight:800; font-size:20px; }
+  header b { font-size:20px; letter-spacing:-.01em; }
+  .hero { padding:56px 0 40px; text-align:center; }
+  .hero .badge { display:inline-block; padding:8px 20px; border-radius:999px; background:rgba(45,212,191,.1);
+    border:1px solid rgba(45,212,191,.4); color:var(--mint); font-size:14px; font-weight:700; margin-bottom:28px; }
+  h1 { font-size:clamp(32px,6vw,56px); line-height:1.25; font-weight:800; letter-spacing:-.02em; }
+  h1 .accent { color:var(--mint); }
+  .hero p { margin:24px auto 0; max-width:560px; font-size:clamp(15px,2.5vw,18px); color:var(--body); }
+  .cta { margin-top:36px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 28px; border-radius:14px;
+    font-size:16px; font-weight:700; text-decoration:none; transition:transform .15s ease; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn.primary { background:linear-gradient(135deg,var(--blue),#1D4ED8); color:#fff; }
+  .btn.ghost { background:var(--surface); border:1px solid var(--border); color:var(--ink); }
+  .note { margin-top:14px; font-size:13px; color:var(--body); }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; padding:48px 0; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:28px; }
+  .card .icon { font-size:28px; }
+  .card h3 { margin:14px 0 8px; font-size:19px; letter-spacing:-.01em; }
+  .card h3 span { color:var(--mint); }
+  .card p { font-size:14.5px; color:var(--body); }
+  .strip { text-align:center; padding:28px 0 8px; }
+  .strip .pills { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:16px; }
+  .pill { padding:8px 18px; border-radius:999px; background:var(--surface); border:1px solid var(--border);
+    font-size:13.5px; font-weight:600; color:var(--body); }
+  .free { margin:40px 0; text-align:center; background:var(--surface); border:1px solid var(--border);
+    border-radius:24px; padding:40px 28px; }
+  .free h2 { font-size:26px; letter-spacing:-.01em; }
+  .free h2 span { color:var(--amber); }
+  .free p { margin-top:10px; color:var(--body); font-size:15px; }
+  footer { padding:36px 0 48px; font-size:12.5px; color:#6B7A94; border-top:1px solid var(--border); margin-top:48px; }
+  footer p + p { margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="mark">S</div><b>StockAlerter</b></header>
+
+  <section class="hero">
+    <span class="badge">국내·미국 전 종목 주가 알림</span>
+    <h1>차트에 선을 긋고,<br><span class="accent">이탈하면 알림</span> 받으세요</h1>
+    <p>추세선·수평선을 직접 긋고, 가격이 선을 깨는 순간 휴대폰이 알려줍니다.
+       코스피부터 나스닥까지 16,000+ 종목, 이제 차트가 당신을 부릅니다.</p>
+    <div class="cta">
+      <!-- 출시 시 스토어 URL 로 교체. referrer 파라미터 유지 (KPI 추적) -->
+      <a class="btn primary" href="#" data-store="https://play.google.com/store/apps/details?id=kr.co.codennect.stockalerter&referrer=utm_source%3Dlanding">Google Play 에서 받기</a>
+      <a class="btn ghost" href="https://codennect.co.kr/contact/">출시 소식 받기 · 문의</a>
+    </div>
+    <p class="note">알림 3개까지 무료 · 회원가입 없이 차트 조회 가능</p>
+  </section>
+
+  <section class="features">
+    <div class="card"><div class="icon">📈</div>
+      <h3><span>추세선 알림</span></h3>
+      <p>차트에 그린 추세선·수평선을 가격이 돌파하면 즉시 푸시 알림. 지정가만 되는 증권사 앱과 다릅니다.</p></div>
+    <div class="card"><div class="icon">🌐</div>
+      <h3>국장+미장 <span>16,000+ 종목</span></h3>
+      <p>코스피·코스닥·나스닥·NYSE 전 종목 실시간 시세와 분봉부터 월봉까지 깊은 차트 히스토리. 코인·환율도 한 앱에서.</p></div>
+    <div class="card"><div class="icon">🔔</div>
+      <h3><span>프리셋 알림</span> 5종</h3>
+      <p>52주 신고가·신저가, 이동평균 골든/데드 크로스 — 자주 쓰는 조건은 원탭으로 설정.</p></div>
+    <div class="card"><div class="icon">⭐</div>
+      <h3>관심종목 <span>그룹·메모</span></h3>
+      <p>보유/관심/관망 그룹으로 나누고 종목마다 메모. 국내/미국 분리 보기로 시차 관리까지.</p></div>
+    <div class="card"><div class="icon">💬</div>
+      <h3>종목 <span>토론방</span></h3>
+      <p>같은 종목을 보는 사람들과 의견 교환. 알림이 온 순간, 다른 사람들의 시각도 함께 확인하세요.</p></div>
+    <div class="card"><div class="icon">🔒</div>
+      <h3>가볍고 <span>깨끗하게</span></h3>
+      <p>개인정보 최소 수집. 시세 조회는 회원가입 없이 바로, 알림이 필요할 때만 계정을 만드세요.</p></div>
+  </section>
+
+  <section class="strip">
+    <h2 style="font-size:22px">이런 분들이 씁니다</h2>
+    <div class="pills">
+      <span class="pill">장중에 차트 못 보는 직장인</span>
+      <span class="pill">주봉 추세선으로 길게 보는 투자자</span>
+      <span class="pill">미장 새벽 알림이 필요한 서학개미</span>
+      <span class="pill">신고가 돌파만 노리는 트레이더</span>
+    </div>
+  </section>
+
+  <section class="free">
+    <h2>무료로 시작하세요 — <span>알림 3개까지 무료</span></h2>
+    <p>더 많은 알림이 필요해지면 그때 구독하면 됩니다.</p>
+  </section>
+
+  <footer>
+    <p><b>StockAlerter</b> · Tony AI Lab / codennect</p>
+    <p>본 서비스는 시세 정보와 알림을 제공하는 정보 서비스이며, 투자 자문·매매 중개 서비스가 아닙니다.
+       시세는 데이터 사정에 따라 지연될 수 있으며, 투자 판단과 그 책임은 이용자 본인에게 있습니다.</p>
+    <p><a href="https://codennect.co.kr/legal/stockalerter-privacy.html" style="color:#6B7A94">개인정보처리방침</a> ·
+       <a href="https://codennect.co.kr/contact/" style="color:#6B7A94">문의</a></p>
+  </footer>
+</div>
+</body>
+</html>
